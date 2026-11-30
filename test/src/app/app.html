@@ -1,0 +1,26 @@
+
+<main class="main">
+  <header><h1>Hola coder, {{ title() }}</h1></header>
+  <div class="content">
+    <div class="contador">
+      <div class="output"><h1>{{counter()}}</h1></div>
+      <div class="btns">
+        <button class="mas" (click)="increment()">+</button>
+        <button class="reset" (click)="reset()">reset</button>
+        <button class="menos" (click)="decrement()">-</button>
+      </div>
+    </div>
+    <div>
+      <button (click)="vaciar()">vaciar</button>
+      <ul class="lista">
+      @for(product of products(); track product.id) {
+        <li>nombre: {{product.name}}, precio: {{product.precio}}</li>
+        }@empty {
+        <li>Lista vacia</li>
+        }
+      </ul>
+    </div>
+  </div>
+</main>
+
+<router-outlet />

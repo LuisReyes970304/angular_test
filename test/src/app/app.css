@@ -1,0 +1,91 @@
+
+main {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+}
+
+header {
+    width: 100%;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(121, 124, 124);
+    color: white;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90%;
+    width: 100%;
+}
+
+.contador {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 10px;
+    gap: 10px;
+    width: 300px;
+    height: 250px;
+}
+
+.output {
+    width: 50%;
+    height: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(121, 124, 124);
+    font-size: larger;
+    border-radius: 50px;
+}
+
+.output h1 {
+    display: flex;
+    margin: auto;
+    color: white;
+}
+
+.btns {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.mas {
+    width: 30px;
+    background-color: rgb(79, 202, 131);
+    border-radius: 50px;
+}
+
+.reset {
+    width: 50px;
+    background-color: rgb(189, 190, 189);
+    border-radius: 50px;
+}
+
+.menos {
+    width: 30px;
+    background-color: rgb(209, 115, 115);
+    border-radius: 50px;
+}
+
+.lista {
+    width: 200px;
+    height: auto;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
