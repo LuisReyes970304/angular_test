@@ -1,0 +1,7 @@
+services:
+  frontend:
+    build: ./
+    container_name: test_angular
+    ports:
+      - "4200:4200"
+
