@@ -1,1 +1,5 @@
-<p>elements works!</p>
+<form (submit)="onSubmit($event)">
+    <input type="text" [formField]="productForm.name" placeholder="Nombre del producto...">
+    <input type="number" [formField]="productForm.price" placeholder="Precio del producto...">
+    <button type="submit">Guardar</button>
+</form>

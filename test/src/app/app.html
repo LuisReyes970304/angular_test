@@ -14,12 +14,13 @@
       <button (click)="vaciar()">vaciar</button>
       <ul class="lista">
       @for(product of products(); track product.id) {
-        <li>nombre: {{product.name}}, precio: {{product.precio}}</li>
+        <li>nombre: {{product.name}}, precio: {{product.price}}</li>
         }@empty {
         <li>Lista vacia</li>
         }
       </ul>
     </div>
+    <app-elements (productAdded)="addProduct($event)" />
   </div>
 </main>
 

@@ -1,22 +1,31 @@
-import { Component, signal } from '@angular/core';
-import {form, FormField} from '@angular/forms/signals';
-
+import { Component, output, signal } from '@angular/core';
+import { form, FormField } from '@angular/forms/signals';
 
 @Component({
   imports: [FormField],
   selector: 'app-elements',
   styleUrl: './elements.css',
-    template: `
-    <input type="email" [formField]="loginForm.email" />
-    <input type="password" [formField]="loginForm.password" />
-  `,
+  templateUrl: './elements.html'
 })
 export class Elements {
+  readonly productAdded = output<{ name: string; price: number }>();
+
   newProductModel = signal({
     name: '',
-    price: '',
+    price: null as number | null,
   });
 
-  loginForm = form(this.newProductModel);
+  protected readonly productForm = form(this.newProductModel);
+
+  onSubmit(event: Event) {
+    event.preventDefault();
+    const { name, price } = this.newProductModel();
+
+    if (name.trim() && price !== null) {
+      this.productAdded.emit({ name: name.trim(), price });
+      this.newProductModel.set({ name: '', price: null });
+    }
+  }
 }
+
 
